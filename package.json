@@ -1,0 +1,21 @@
+{
+  "name": "aeo-audit-toolkit",
+  "version": "1.0.0",
+  "description": "Dependency-free Node scripts for auditing whether AI answer engines and search crawlers can read your site. By Rivac AI Labs.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rivac AI Labs (https://rivaclabs.com)",
+  "homepage": "https://github.com/Rivac-AI-Labs/aeo-audit-toolkit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rivac-AI-Labs/aeo-audit-toolkit.git"
+  },
+  "keywords": ["aeo", "geo", "seo", "ai-search", "crawlability", "structured-data", "answer-engine-optimization", "googlebot", "gptbot"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "audit": "node crawl-audit.js",
+    "entity": "node entity-check.js",
+    "verify": "node verify-template.js",
+    "diag": "node domain-diag.js"
+  }
+}
