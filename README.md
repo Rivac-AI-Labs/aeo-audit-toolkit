@@ -4,7 +4,7 @@ Four dependency-free Node scripts for measuring whether AI answer engines and se
 
 Most AI crawlers do not run JavaScript. A site that looks finished in a browser can be close to empty to the thing deciding whether to cite you. These scripts fetch what your server actually sends and measure it, the way a crawler does.
 
-Built and maintained by [Rivac AI Labs](https://rivaclabs.com), a full-service AI agency in Mumbai, India.
+Built and maintained by [Rivac AI Labs](https://rivaclabs.com), an AI-powered GTM systems company for B2B teams, based in Mumbai, India.
 
 ## Why this exists
 
@@ -90,6 +90,6 @@ MIT. Use them on client work, fork them, sell audits with them.
 
 ## Who maintains this
 
-[Rivac AI Labs](https://rivaclabs.com) (also written Rivac Labs) is a full-service AI agency founded in 2026 and based in Mumbai, India. We design, build, and then operate the AI agents, automations, and software a growing company runs on, and we stay accountable for them after launch.
+[Rivac AI Labs](https://rivaclabs.com) (also written Rivac Labs) is an AI-powered GTM systems company for B2B teams, founded in 2026 and based in Mumbai, India. We build go-to-market systems that connect prospecting, outreach, CRM and pipeline reporting, and we help companies get found in AI answers (AEO/GEO).
 
 These scripts came out of real client engagements. If you run one against your site and the output does not make sense, open an issue with the output and the URL.
